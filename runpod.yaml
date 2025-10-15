@@ -1,0 +1,4 @@
+# Optional helper metadata for your own reference; not required by RunPod.
+name: wan22-i2v-runpod
+handler: rp_handler.py
+readme: README.md

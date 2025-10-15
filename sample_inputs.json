@@ -1,0 +1,20 @@
+{
+  "health": {
+    "input": {
+      "action": "health"
+    }
+  },
+  "dry_run": {
+    "input": {
+      "action": "dry-run"
+    }
+  },
+  "i2v_prompt_only": {
+    "input": {
+      "action": "i2v",
+      "prompt": "a cinematic push-in shot of a neon-lit robot",
+      "num_frames": 16,
+      "seed": 123
+    }
+  }
+}

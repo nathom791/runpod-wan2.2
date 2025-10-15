@@ -1,0 +1,17 @@
+# Core
+torch>=2.3.0
+torchvision>=0.18.0
+accelerate>=0.33.0
+transformers>=4.43.0
+diffusers>=0.30.0
+safetensors>=0.4.3
+numpy
+pillow
+requests
+
+# RunPod serverless
+runpod>=1.4.0
+
+# Optional: video IO
+imageio[ffmpeg]
+opencv-python-headless
